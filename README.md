@@ -1,11 +1,11 @@
 # Hola, soy Iván David 👋
 
-**Desarrollador .NET** en Ciudad Real (España). Trabajo a diario con **C# / .NET**, scripting en **Lua**, **Git** y **CI/CD**, y en mis proyectos personales hago full-stack con **React** y **Node.js**. Además tengo formación en **ciberseguridad**.
+**Desarrollador .NET** en Ciudad Real (España). Trabajo a diario con **C# / .NET**, scripting en **Lua**, **Git** y **CI/CD**, y en mis proyectos personales hago full-stack con **React** y **Node.js**. Además tengo formación especializada en **ciberseguridad** e **inteligencia artificial / Big Data**.
 
 - 🔧 **Día a día:** aplicaciones .NET, automatización, gestión de releases y pipelines CI/CD
-- 🎓 **Formación:** Curso de Especialización en Ciberseguridad en entornos TI (2026)
+- 🎓 **Formación:** Técnico Superior en DAM y DAW + especializaciones en Ciberseguridad e IA y Big Data
 - 🧠 **Aprendiendo ahora:** ASP.NET Core, Clean Architecture, microservicios, React y Angular
-- 💼 **Disponible para:** proyectos freelance pequeños (webs, apps internas, automatizaciones) y **clases de programación** (C#/.NET, bases de datos, FP DAW/DAM/ASIR)
+- 💼 **Disponible para:** proyectos freelance pequeños (webs, apps internas, automatizaciones) y **clases de programación** (C#/.NET, bases de datos, Python, FP DAM/DAW)
 - ✉️ **Contacto:** [iveen98@gmail.com](mailto:iveen98@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ivan-david-medina-vallez-656779154)
 
 [![TryHackMe Badge](https://tryhackme-badges.s3.amazonaws.com/iveen98.png)](https://tryhackme.com/p/iveen98)
@@ -28,6 +28,20 @@ Gestor de **feature flags** con ASP.NET Core: interfaz MVC y API REST, autentica
 
 ---
 
+## 🎓 Formación
+
+| Titulación | Centro | Año |
+|---|---|---|
+| **Curso de Especialización en Ciberseguridad en entornos TI** (720 h) · nota media **9,67** | CIFP Virgen de Gracia, Puertollano | 2026 |
+| **Curso de Especialización en Inteligencia Artificial y Big Data** (600 h) · nota media **9,60** | CIFP Virgen de Gracia, Puertollano | 2025 |
+| **Técnico Superior en Desarrollo de Aplicaciones Web (DAW)** | CIFP Virgen de Gracia, Puertollano | 2024 |
+| **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)** | CIFP Virgen de Gracia, Puertollano | 2019 |
+
+**Ciberseguridad:** respuesta a incidentes, bastionado de redes y sistemas, puesta en producción segura, análisis forense, hacking ético y normativa.
+**IA y Big Data:** modelos de IA, aprendizaje automático, programación de IA y sistemas de Big Data.
+
+---
+
 ## 🛠️ Tecnologías
 
 <p align="left">
@@ -45,7 +59,7 @@ Gestor de **feature flags** con ASP.NET Core: interfaz MVC y API REST, autentica
   <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" title="Python" />
 </p>
 
-**También:** Lua · CI/CD · Jira · seguridad en entornos TI
+**También:** Lua · CI/CD · Jira · Machine Learning · Big Data · hacking ético y análisis forense
 
 ---
 
